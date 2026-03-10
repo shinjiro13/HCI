@@ -1,0 +1,464 @@
+/* Ensure the whole app has the dark Navy background */
+body, #root, .App {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a; /* Deep Navy */
+  color: white;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* This centers everything vertically */
+  text-align: center;
+  background-color: #0f172a;
+  color: white;
+}
+
+/* Make the Title Massive */
+.page-container h1 {
+  font-size: 5rem; /* Way bigger */
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+/* Make the Subtitle readable */
+.page-container p {
+  font-size: 1.5rem;
+  color: #94a3b8;
+  margin-bottom: 40px;
+}
+
+/* Make the Button look like a real portal entry */
+.btn-primary {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 20px 50px; /* Big clickable area */
+  border-radius: 50px; /* Rounded pill shape */
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+  text-transform: uppercase;
+}
+
+.btn-primary:hover {
+  background: #38bdf8;
+  transform: scale(1.1); /* Slightly pops out when you hover */
+}
+
+.btn-primary {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.login-box {
+  background: #1e293b;
+  padding: 40px;
+  border-radius: 15px;
+  display: inline-block;
+}
+
+.input-field {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: none;
+}
+
+* Fix the Navbar to spread across the screen */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #1e293b;
+  width: 100%; /* Make it full width */
+  box-sizing: border-box;
+}
+
+.settings-dropdown {
+  position: absolute;
+  right: 20px;
+  top: 60px;
+  background: #334155;
+  border: 1px solid #0ea5e9;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.settings-dropdown button {
+  background: none;
+  border: none;
+  color: white;
+  padding: 15px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.settings-dropdown button:hover {
+  background: #0ea5e9;
+}
+
+/* Make the cards wider and better spaced */
+.stat-card {
+  background: #1e293b;
+  padding: 40px; /* More breathing room inside */
+  border-radius: 15px;
+  margin: 20px auto; /* Centers the card */
+  width: 90%; /* Responsive width */
+  max-width: 400px; /* Prevents it from getting too huge on big screens */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.big-num {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #0ea5e9;
+}
+/* Center the login card on the screen */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.login-card {
+  background: #1e293b;
+  padding: 60px; /* Big padding for a big box */
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px; /* Makes the box wide */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.qr-image {
+  width: 250px; /* Big QR Code */
+  height: 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+.qr-image:hover {
+  transform: scale(1.05); /* Grows slightly when you hover */
+  border: 2px solid #0ea5e9;
+}
+
+.input-field {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+  font-size: 1.1rem;
+}
+/* Center everything and give it a proper background */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Start from top */
+  min-height: 100vh;
+  padding: 40px;
+  background-color: #0f172a; /* Deep Navy */
+}
+
+/* Make the Navbar span the whole width */
+.navbar {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+/* Make the cards MUCH bigger */
+.stat-card {
+  background: #1e293b;
+  padding: 60px; /* Big internal spacing */
+  border-radius: 20px;
+  margin: 20px 0;
+  width: 100%;
+  max-width: 600px; /* Force it to be wide */
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Make the numbers giant */
+.big-num {
+  font-size: 6rem; /* Huge numbers */
+  font-weight: 800;
+  margin: 20px 0;
+}
+
+/* Style the buttons to be chunky and clickable */
+.btn-primary {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+.btn-secondary {
+  background: #334155;
+  color: white;
+  border: 1px solid #38bdf8;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #38bdf8;
+  color: #0f172a;
+}
+/* Make the Hamburger Icon huge and clean */
+.menu-trigger {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 3rem; /* Extra large icon */
+  cursor: pointer;
+  line-height: 1;
+  transition: color 0.3s;
+}
+
+.menu-trigger:hover {
+  color: #0ea5e9;
+}
+
+/* Force everything to the center of the screen */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* The Inquiry Box */
+.inquiry-box {
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 40px;
+}
+
+/* This separates the two bottom cards */
+.bottom-grid {
+  display: flex;
+  justify-content: center; 
+  gap: 50px; /* This creates the physical space between them */
+  width: 100%;
+  max-width: 900px;
+}
+
+.small-card {
+  flex: 1; /* Makes both cards equal size */
+  max-width: 420px;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.stat-card {
+  background-color: var(--card-bg);
+  border: 1px solid #334155; /* Subtle border */
+}
+
+.big-num {
+  color: var(--primary-blue); /* All big numbers will follow the primary blue */
+}
+
+.btn-primary {
+  background-color: var(--primary-blue);
+}
+
+.status-text {
+  color: var(--primary-blue);
+}
+/* Specific styles for the Home Page ONLY */
+.home-light-theme {
+  background-color: #ffffff; /* White Background */
+  color: #0ea5e9;            /* Blue Text */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Make Home Page Cards light with blue borders */
+.home-light-theme .stat-card {
+  background-color: #f8fafc; 
+  border: 2px solid #0ea5e9;
+  color: #0ea5e9;
+  box-shadow: 0 4px 15px rgba(14, 165, 233, 0.1);
+}
+
+/* Make Home Page Header blue text */
+.home-light-theme .navbar {
+  background-color: #ffffff;
+  border-bottom: 2px solid #0ea5e9;
+  color: #0ea5e9;
+}
+
+/* Make the ≡ icon blue on this page */
+.home-light-theme .menu-trigger {
+  color: #0ea5e9;
+}
+
+/* Big numbers stay blue */
+.home-light-theme .big-num {
+  color: #0ea5e9;
+}
+
+/* Secondary buttons (Schedule/Medicine) on white background */
+.home-light-theme .btn-secondary {
+  background: white;
+  color: #0ea5e9;
+  border: 2px solid #0ea5e9;
+}
+/* Specific styles for the Home Page ONLY */
+.home-light-theme {
+  background-color: #ffffff; /* Page background stays white */
+  color: #0ea5e9;            /* Page text stays blue */
+  /* (other container settings like min-height, flex, padding) */
+}
+
+/* MAKE THE BOXES SOLID BLUE */
+.home-light-theme .stat-card {
+  background-color: #; /* SOLID BLUE BACKGROUND FOR THE BOX */
+  border: none;             /* REMOVE THE BLUE BORDER */
+  border-radius: 20px;
+  padding: 40px;
+  min-width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Deeper shadow for pop */
+}
+
+/* CHANGE THE TEXT INSIDE THE BLUE BOXES TO WHITE */
+.home-light-theme .stat-card h3,
+.home-light-theme .stat-card h4,
+.home-light-theme .stat-card p {
+  color: #ffffff !important; /* Forces text inside to be white */
+}
+
+/* Keep the big yellow number special */
+.home-light-theme .stat-card .big-num[style*="#fbbf24"] {
+  color: #fbbf24 !important;
+}
+
+/* KEEP THE BUTTONS ON THE WHITE PAGE BACKGROUND BLUE */
+.home-light-theme .button-group .btn-secondary {
+  /* ... rest of your btn-secondary settings ... */
+}
+/* Page remains white */
+.home-light-theme {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* BOXES ARE NOW DARK NAVY BLUE */
+.home-light-theme .stat-card {
+  background-color: #1e293b; /* Deep Navy Blue */
+  color: #ffffff;            /* White text for contrast */
+  border: none;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Ensure all headings and numbers inside the dark box are white */
+.home-light-theme .stat-card h3, 
+.home-light-theme .stat-card p,
+.home-light-theme .stat-card .big-num {
+  color: #ffffff;
+}
+
+/* Keep the capacity number Yellow so it stands out */
+.home-light-theme .stat-card .big-num-yellow {
+  color: #fbbf24 !important;
+}
+/* Update the Header Text and Icon to Navy Blue */
+.home-light-theme .logo-text {
+  color: #0f172a !important; /* Deep Navy Blue for the Title */
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.home-light-theme .menu-trigger {
+  color: #0f172a !important; /* Deep Navy Blue for the ≡ Icon */
+  font-size: 3rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Update the horizontal line below the header to be navy too */
+.home-light-theme .navbar {
+  border-bottom: 2px solid #0f172a !important;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-bottom: 30px;
+}
+/* Update ONLY the Join ER Line button */
+.home-light-theme .btn-primary {
+  background-color: transparent !important; /* Make background clear like the others */
+  color: #ffffff !important;                /* Keep letters white */
+  border: 2px solid #ffffff !important;      /* THE BORDER: Solid white line */
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect: Fills in white when you point at it */
+.home-light-theme .btn-primary:hover {
+  background-color: #ffffff !important;
+  color: #0f172a !important; /* Text turns navy on hover */
+}
