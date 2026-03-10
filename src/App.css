@@ -469,7 +469,28 @@ body, #root, .App {
     padding: 10px;
     width: 100%;
   }
+/* MOBILE FIX FOR WELCOME TEXT */
+@media (max-width: 480px) {
+  /* Target the main title on the Welcome/Login screen */
+  .welcome-container h1, 
+  .welcome-title,
+  .logo-text {
+    font-size: 1.5rem !important; /* Shrinks the text so it fits on one line */
+    letter-spacing: 1px;
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+    padding: 0 10px;
+  }
 
+  /* Target the "CARE" or sub-text part */
+  .welcome-subtitle, 
+  .welcome-container p {
+    font-size: 0.9rem !important;
+    max-width: 80%; /* Keeps text from touching the edges */
+    margin: 10px auto;
+  }
+}
   /* Make the title smaller so it doesn't wrap weirdly */
   .home-light-theme .logo-text {
     font-size: 1.1rem;
