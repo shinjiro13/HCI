@@ -462,3 +462,43 @@ body, #root, .App {
   background-color: #ffffff !important;
   color: #0f172a !important; /* Text turns navy on hover */
 }
+/* MOBILE FIXES (For screens smaller than 768px) */
+@media (max-width: 768px) {
+  /* Make the main container fit the phone width */
+  .home-light-theme {
+    padding: 10px;
+    width: 100%;
+  }
+
+  /* Make the title smaller so it doesn't wrap weirdly */
+  .home-light-theme .logo-text {
+    font-size: 1.1rem;
+    text-align: left;
+  }
+
+  /* Stack the cards vertically instead of side-by-side */
+  .bottom-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  /* Make the boxes full width on mobile */
+  .home-light-theme .stat-card {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px; /* Smaller padding for smaller screens */
+  }
+
+  /* Make the buttons stack or wrap better */
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Adjust the big numbers so they aren't massive */
+  .big-num, .big-num-yellow {
+    font-size: 3rem !important;
+  }
+}
